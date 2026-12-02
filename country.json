@@ -1,0 +1,1145 @@
+{
+  "name": "France",
+  "slug": "france",
+  "iso2": "FR",
+  "accent": "#002395",
+  "capital": "Paris",
+  "officialName": "République française",
+  "tagline": "Paris and the régions, through Sébastien Lecornu's second government.",
+  "population": "About 68 million",
+  "departmentsOnline": 20,
+  "languages": [
+    "French"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "The second Lecornu government, portfolio by portfolio.",
+    "Région, département and commune, including the overseas regions.",
+    "FranceConnect, Assurance Maladie and the education ministry stay distinct."
+  ],
+  "priorityServices": [
+    "premier-ministre",
+    "education",
+    "enseignement-superieur",
+    "outre-mer",
+    "justice",
+    "interieur"
+  ],
+  "nationalFocus": "Keep the school file at Éducation nationale and the care file at the health ministry, and do not merge the overseas ministry into a generic interior desk.",
+  "geo": {
+    "levels": [
+      "Région",
+      "Département",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Île-de-France",
+        "districts": [
+          {
+            "name": "Paris",
+            "areas": [
+              "Louvre",
+              "Popincourt",
+              "Passy"
+            ]
+          },
+          {
+            "name": "Seine-Saint-Denis",
+            "areas": [
+              "Saint-Denis",
+              "Montreuil",
+              "Aubervilliers"
+            ]
+          },
+          {
+            "name": "Hauts-de-Seine",
+            "areas": [
+              "Boulogne-Billancourt",
+              "Nanterre"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Auvergne-Rhône-Alpes",
+        "districts": [
+          {
+            "name": "Rhône",
+            "areas": [
+              "Lyon",
+              "Villeurbanne"
+            ]
+          },
+          {
+            "name": "Isère",
+            "areas": [
+              "Grenoble",
+              "Échirolles"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Provence-Alpes-Côte d'Azur",
+        "districts": [
+          {
+            "name": "Bouches-du-Rhône",
+            "areas": [
+              "Marseille",
+              "Aix-en-Provence"
+            ]
+          },
+          {
+            "name": "Alpes-Maritimes",
+            "areas": [
+              "Nice",
+              "Cannes"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nouvelle-Aquitaine",
+        "districts": [
+          {
+            "name": "Gironde",
+            "areas": [
+              "Bordeaux",
+              "Mérignac"
+            ]
+          },
+          {
+            "name": "Pyrénées-Atlantiques",
+            "areas": [
+              "Pau",
+              "Bayonne"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bretagne",
+        "districts": [
+          {
+            "name": "Ille-et-Vilaine",
+            "areas": [
+              "Rennes",
+              "Saint-Malo"
+            ]
+          },
+          {
+            "name": "Finistère",
+            "areas": [
+              "Brest",
+              "Quimper"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Réunion",
+        "districts": [
+          {
+            "name": "La Réunion",
+            "areas": [
+              "Saint-Denis",
+              "Saint-Paul",
+              "Saint-Pierre"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guadeloupe",
+        "districts": [
+          {
+            "name": "Guadeloupe",
+            "areas": [
+              "Pointe-à-Pitre",
+              "Les Abymes",
+              "Basse-Terre"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Semi-presidential republic. The president is head of state and the prime minister, responsible to the National Assembly, leads the government.",
+  "executive": "President Emmanuel Macron is head of state and Prime Minister Sébastien Lecornu leads his second government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "France services for Sébastien Lecornu's second government: Éducation nationale, the health ministry, Assurance Maladie and FranceConnect, across the régions and overseas départements.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lecornu_governments",
+    "https://www.info.gouv.fr/"
+  ],
+  "ministries": [
+    {
+      "slug": "premier-ministre",
+      "name": "Premier ministre (Prime Minister)",
+      "description": "Premier ministre (Prime Minister) is the desk residents of République française use for Décret du Premier ministre, Circulaire de Matignon, and Pétition transmise à Matignon. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Décret du Premier ministre",
+          "description": "Décret du Premier ministre is a live service of Premier ministre (Prime Minister). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Circulaire de Matignon",
+          "description": "Circulaire de Matignon is a live service of Premier ministre (Prime Minister). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pétition transmise à Matignon",
+          "description": "Pétition transmise à Matignon is a live service of Premier ministre (Prime Minister). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Décret du Premier ministre file was sent back because the name on the form does not match the civil register used by Premier ministre (Prime Minister).",
+        "The receipt for Circulaire de Matignon is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pétition transmise à Matignon without travelling twice."
+      ],
+      "documentTips": [
+        "For Décret du Premier ministre, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Circulaire de Matignon, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Décret du Premier ministre",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Premier ministre (Prime Minister). Ask whether Décret du Premier ministre is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Décret du Premier ministre with the name and date already held for Circulaire de Matignon."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pétition transmise à Matignon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministère de l'Éducation nationale (National Education)",
+      "description": "Ministère de l'Éducation nationale (National Education) is the desk residents of République française use for Affectation en collège, Diplôme national du brevet, and Bourse de lycée. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Affectation en collège",
+          "description": "Affectation en collège is a live service of Ministère de l'Éducation nationale (National Education). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Diplôme national du brevet",
+          "description": "Diplôme national du brevet is a live service of Ministère de l'Éducation nationale (National Education). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bourse de lycée",
+          "description": "Bourse de lycée is a live service of Ministère de l'Éducation nationale (National Education). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Affectation en collège file was sent back because the name on the form does not match the civil register used by Ministère de l'Éducation nationale (National Education).",
+        "The receipt for Diplôme national du brevet is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bourse de lycée without travelling twice."
+      ],
+      "documentTips": [
+        "For Affectation en collège, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Diplôme national du brevet, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Affectation en collège",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Éducation nationale (National Education). Ask whether Affectation en collège is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Affectation en collège with the name and date already held for Diplôme national du brevet."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bourse de lycée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "enseignement-superieur",
+      "name": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research)",
+      "description": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research) is the desk residents of République française use for Parcoursup, Inscription universitaire, and Bourse du CROUS. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Parcoursup",
+          "description": "Parcoursup is a live service of Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inscription universitaire",
+          "description": "Inscription universitaire is a live service of Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bourse du CROUS",
+          "description": "Bourse du CROUS is a live service of Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Parcoursup file was sent back because the name on the form does not match the civil register used by Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research).",
+        "The receipt for Inscription universitaire is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bourse du CROUS without travelling twice."
+      ],
+      "documentTips": [
+        "For Parcoursup, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Inscription universitaire, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Parcoursup",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace (Higher Education and Research). Ask whether Parcoursup is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Parcoursup with the name and date already held for Inscription universitaire."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bourse du CROUS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "outre-mer",
+      "name": "Ministère des Outre-mer (Overseas)",
+      "description": "Ministère des Outre-mer (Overseas) is the desk residents of République française use for Dossier ultramarin, Continuité territoriale, and Aide à la mobilité. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Dossier ultramarin",
+          "description": "Dossier ultramarin is a live service of Ministère des Outre-mer (Overseas). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Continuité territoriale",
+          "description": "Continuité territoriale is a live service of Ministère des Outre-mer (Overseas). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide à la mobilité",
+          "description": "Aide à la mobilité is a live service of Ministère des Outre-mer (Overseas). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Dossier ultramarin file was sent back because the name on the form does not match the civil register used by Ministère des Outre-mer (Overseas).",
+        "The receipt for Continuité territoriale is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Aide à la mobilité without travelling twice."
+      ],
+      "documentTips": [
+        "For Dossier ultramarin, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Continuité territoriale, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier ultramarin",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Outre-mer (Overseas). Ask whether Dossier ultramarin is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Dossier ultramarin with the name and date already held for Continuité territoriale."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Aide à la mobilité."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministère de la Justice (Justice)",
+      "description": "Ministère de la Justice (Justice) is the desk residents of République française use for Casier judiciaire, Aide juridictionnelle, and Acte d'état civil. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is a live service of Ministère de la Justice (Justice). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide juridictionnelle",
+          "description": "Aide juridictionnelle is a live service of Ministère de la Justice (Justice). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Acte d'état civil",
+          "description": "Acte d'état civil is a live service of Ministère de la Justice (Justice). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Casier judiciaire file was sent back because the name on the form does not match the civil register used by Ministère de la Justice (Justice).",
+        "The receipt for Aide juridictionnelle is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Acte d'état civil without travelling twice."
+      ],
+      "documentTips": [
+        "For Casier judiciaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Aide juridictionnelle, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Casier judiciaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Justice (Justice). Ask whether Casier judiciaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Casier judiciaire with the name and date already held for Aide juridictionnelle."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Acte d'état civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interieur",
+      "name": "Ministère de l'Intérieur (Interior)",
+      "description": "Ministère de l'Intérieur (Interior) is the desk residents of République française use for Carte nationale d'identité, Passeport, and Titre de séjour. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Carte nationale d'identité",
+          "description": "Carte nationale d'identité is a live service of Ministère de l'Intérieur (Interior). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Passeport",
+          "description": "Passeport is a live service of Ministère de l'Intérieur (Interior). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Titre de séjour",
+          "description": "Titre de séjour is a live service of Ministère de l'Intérieur (Interior). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte nationale d'identité file was sent back because the name on the form does not match the civil register used by Ministère de l'Intérieur (Interior).",
+        "The receipt for Passeport is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Titre de séjour without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte nationale d'identité, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Passeport, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte nationale d'identité",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Intérieur (Interior). Ask whether Carte nationale d'identité is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte nationale d'identité with the name and date already held for Passeport."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Titre de séjour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "armees",
+      "name": "Ministère des Armées (Armed Forces)",
+      "description": "Ministère des Armées (Armed Forces) is the desk residents of République française use for Journée défense et citoyenneté, Pension militaire, and Réserve opérationnelle. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Journée défense et citoyenneté",
+          "description": "Journée défense et citoyenneté is a live service of Ministère des Armées (Armed Forces). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pension militaire",
+          "description": "Pension militaire is a live service of Ministère des Armées (Armed Forces). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réserve opérationnelle",
+          "description": "Réserve opérationnelle is a live service of Ministère des Armées (Armed Forces). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Journée défense et citoyenneté file was sent back because the name on the form does not match the civil register used by Ministère des Armées (Armed Forces).",
+        "The receipt for Pension militaire is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Réserve opérationnelle without travelling twice."
+      ],
+      "documentTips": [
+        "For Journée défense et citoyenneté, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pension militaire, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Journée défense et citoyenneté",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Armées (Armed Forces). Ask whether Journée défense et citoyenneté is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Journée défense et citoyenneté with the name and date already held for Pension militaire."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Réserve opérationnelle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "travail",
+      "name": "Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment)",
+      "description": "Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment) is the desk residents of République française use for France Travail inscription, Contrat de travail, and Inspection du travail. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "France Travail inscription",
+          "description": "France Travail inscription is a live service of Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Contrat de travail",
+          "description": "Contrat de travail is a live service of Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inspection du travail",
+          "description": "Inspection du travail is a live service of Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A France Travail inscription file was sent back because the name on the form does not match the civil register used by Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment).",
+        "The receipt for Contrat de travail is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Inspection du travail without travelling twice."
+      ],
+      "documentTips": [
+        "For France Travail inscription, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Contrat de travail, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File France Travail inscription",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Travail, de l'Emploi et de l'Insertion économique (Labour and Employment). Ask whether France Travail inscription is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for France Travail inscription with the name and date already held for Contrat de travail."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Inspection du travail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministère de la Culture (Culture)",
+      "description": "Ministère de la Culture (Culture) is the desk residents of République française use for Pass Culture, Label monument historique, and Aide à la création. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Pass Culture",
+          "description": "Pass Culture is a live service of Ministère de la Culture (Culture). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Label monument historique",
+          "description": "Label monument historique is a live service of Ministère de la Culture (Culture). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide à la création",
+          "description": "Aide à la création is a live service of Ministère de la Culture (Culture). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pass Culture file was sent back because the name on the form does not match the civil register used by Ministère de la Culture (Culture).",
+        "The receipt for Label monument historique is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Aide à la création without travelling twice."
+      ],
+      "documentTips": [
+        "For Pass Culture, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Label monument historique, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pass Culture",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Culture (Culture). Ask whether Pass Culture is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pass Culture with the name and date already held for Label monument historique."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Aide à la création."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economie",
+      "name": "Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance)",
+      "description": "Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance) is the desk residents of République française use for Déclaration de revenus, Avis d'imposition, and Création d'entreprise sur le guichet unique. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Déclaration de revenus",
+          "description": "Déclaration de revenus is a live service of Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Avis d'imposition",
+          "description": "Avis d'imposition is a live service of Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Création d'entreprise sur le guichet unique",
+          "description": "Création d'entreprise sur le guichet unique is a live service of Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Déclaration de revenus file was sent back because the name on the form does not match the civil register used by Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance).",
+        "The receipt for Avis d'imposition is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Création d'entreprise sur le guichet unique without travelling twice."
+      ],
+      "documentTips": [
+        "For Déclaration de revenus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Avis d'imposition, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration de revenus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique (Economy and Finance). Ask whether Déclaration de revenus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Déclaration de revenus with the name and date already held for Avis d'imposition."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Création d'entreprise sur le guichet unique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sante",
+      "name": "Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families)",
+      "description": "Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families) is the desk residents of République française use for Carte Vitale, Déclaration de médecin traitant, and Allocation aux adultes handicapés. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Carte Vitale",
+          "description": "Carte Vitale is a live service of Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Déclaration de médecin traitant",
+          "description": "Déclaration de médecin traitant is a live service of Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Allocation aux adultes handicapés",
+          "description": "Allocation aux adultes handicapés is a live service of Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte Vitale file was sent back because the name on the form does not match the civil register used by Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families).",
+        "The receipt for Déclaration de médecin traitant is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Allocation aux adultes handicapés without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte Vitale, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Déclaration de médecin traitant, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte Vitale",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Santé, des Familles, de l'Autonomie et des Personnes handicapées (Health and Families). Ask whether Carte Vitale is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte Vitale with the name and date already held for Déclaration de médecin traitant."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Allocation aux adultes handicapés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "europe",
+      "name": "Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs)",
+      "description": "Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs) is the desk residents of République française use for Inscription au registre des Français établis hors de France, Légalisation, and Conseil aux voyageurs. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Inscription au registre des Français établis hors de France",
+          "description": "Inscription au registre des Français établis hors de France is a live service of Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is a live service of Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Conseil aux voyageurs",
+          "description": "Conseil aux voyageurs is a live service of Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Inscription au registre des Français établis hors de France file was sent back because the name on the form does not match the civil register used by Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs).",
+        "The receipt for Légalisation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Conseil aux voyageurs without travelling twice."
+      ],
+      "documentTips": [
+        "For Inscription au registre des Français établis hors de France, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Légalisation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription au registre des Français établis hors de France",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Europe et des Affaires étrangères (Europe and Foreign Affairs). Ask whether Inscription au registre des Français établis hors de France is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Inscription au registre des Français établis hors de France with the name and date already held for Légalisation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Conseil aux voyageurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "territoires",
+      "name": "Ministère du Partenariat avec les territoires et de la Décentralisation (Territories)",
+      "description": "Ministère du Partenariat avec les territoires et de la Décentralisation (Territories) is the desk residents of République française use for Dotation aux collectivités, Contrat de plan État-région, and Appel à projet territorial. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Dotation aux collectivités",
+          "description": "Dotation aux collectivités is a live service of Ministère du Partenariat avec les territoires et de la Décentralisation (Territories). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Contrat de plan État-région",
+          "description": "Contrat de plan État-région is a live service of Ministère du Partenariat avec les territoires et de la Décentralisation (Territories). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Appel à projet territorial",
+          "description": "Appel à projet territorial is a live service of Ministère du Partenariat avec les territoires et de la Décentralisation (Territories). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Dotation aux collectivités file was sent back because the name on the form does not match the civil register used by Ministère du Partenariat avec les territoires et de la Décentralisation (Territories).",
+        "The receipt for Contrat de plan État-région is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Appel à projet territorial without travelling twice."
+      ],
+      "documentTips": [
+        "For Dotation aux collectivités, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Contrat de plan État-région, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dotation aux collectivités",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Partenariat avec les territoires et de la Décentralisation (Territories). Ask whether Dotation aux collectivités is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Dotation aux collectivités with the name and date already held for Contrat de plan État-région."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Appel à projet territorial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "logement",
+      "name": "Ministère du Logement et de la Rénovation urbaine (Housing)",
+      "description": "Ministère du Logement et de la Rénovation urbaine (Housing) is the desk residents of République française use for Demande de logement social, Aide personnalisée au logement, and Permis de construire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Demande de logement social",
+          "description": "Demande de logement social is a live service of Ministère du Logement et de la Rénovation urbaine (Housing). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide personnalisée au logement",
+          "description": "Aide personnalisée au logement is a live service of Ministère du Logement et de la Rénovation urbaine (Housing). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permis de construire",
+          "description": "Permis de construire is a live service of Ministère du Logement et de la Rénovation urbaine (Housing). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Demande de logement social file was sent back because the name on the form does not match the civil register used by Ministère du Logement et de la Rénovation urbaine (Housing).",
+        "The receipt for Aide personnalisée au logement is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Permis de construire without travelling twice."
+      ],
+      "documentTips": [
+        "For Demande de logement social, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Aide personnalisée au logement, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Demande de logement social",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Logement et de la Rénovation urbaine (Housing). Ask whether Demande de logement social is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Demande de logement social with the name and date already held for Aide personnalisée au logement."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Permis de construire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ecologie",
+      "name": "Ministère de la Transition écologique (Ecological Transition)",
+      "description": "Ministère de la Transition écologique (Ecological Transition) is the desk residents of République française use for Évaluation environnementale, Aide à la rénovation énergétique, and Plan de prévention des risques. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Évaluation environnementale",
+          "description": "Évaluation environnementale is a live service of Ministère de la Transition écologique (Ecological Transition). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide à la rénovation énergétique",
+          "description": "Aide à la rénovation énergétique is a live service of Ministère de la Transition écologique (Ecological Transition). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plan de prévention des risques",
+          "description": "Plan de prévention des risques is a live service of Ministère de la Transition écologique (Ecological Transition). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Évaluation environnementale file was sent back because the name on the form does not match the civil register used by Ministère de la Transition écologique (Ecological Transition).",
+        "The receipt for Aide à la rénovation énergétique is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plan de prévention des risques without travelling twice."
+      ],
+      "documentTips": [
+        "For Évaluation environnementale, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Aide à la rénovation énergétique, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Évaluation environnementale",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Transition écologique (Ecological Transition). Ask whether Évaluation environnementale is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Évaluation environnementale with the name and date already held for Aide à la rénovation énergétique."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plan de prévention des risques."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministère de l'Agriculture (Agriculture)",
+      "description": "Ministère de l'Agriculture (Agriculture) is the desk residents of République française use for Déclaration PAC, Installation du jeune agriculteur, and Certificat phytosanitaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Déclaration PAC",
+          "description": "Déclaration PAC is a live service of Ministère de l'Agriculture (Agriculture). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Installation du jeune agriculteur",
+          "description": "Installation du jeune agriculteur is a live service of Ministère de l'Agriculture (Agriculture). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificat phytosanitaire",
+          "description": "Certificat phytosanitaire is a live service of Ministère de l'Agriculture (Agriculture). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Déclaration PAC file was sent back because the name on the form does not match the civil register used by Ministère de l'Agriculture (Agriculture).",
+        "The receipt for Installation du jeune agriculteur is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificat phytosanitaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Déclaration PAC, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Installation du jeune agriculteur, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration PAC",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Agriculture (Agriculture). Ask whether Déclaration PAC is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Déclaration PAC with the name and date already held for Installation du jeune agriculteur."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificat phytosanitaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "comptes-publics",
+      "name": "Ministère de l'Action et des Comptes publics (Public Accounts)",
+      "description": "Ministère de l'Action et des Comptes publics (Public Accounts) is the desk residents of République française use for Avis de taxe foncière, Mensualisation des impôts, and Réclamation fiscale. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Receipt",
+      "services": [
+        {
+          "name": "Avis de taxe foncière",
+          "description": "Avis de taxe foncière is a live service of Ministère de l'Action et des Comptes publics (Public Accounts). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mensualisation des impôts",
+          "description": "Mensualisation des impôts is a live service of Ministère de l'Action et des Comptes publics (Public Accounts). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réclamation fiscale",
+          "description": "Réclamation fiscale is a live service of Ministère de l'Action et des Comptes publics (Public Accounts). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Avis de taxe foncière file was sent back because the name on the form does not match the civil register used by Ministère de l'Action et des Comptes publics (Public Accounts).",
+        "The receipt for Mensualisation des impôts is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Réclamation fiscale without travelling twice."
+      ],
+      "documentTips": [
+        "For Avis de taxe foncière, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Mensualisation des impôts, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Avis de taxe foncière",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Action et des Comptes publics (Public Accounts). Ask whether Avis de taxe foncière is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Avis de taxe foncière with the name and date already held for Mensualisation des impôts."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Réclamation fiscale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transports",
+      "name": "Ministère des Transports (Transport)",
+      "description": "Ministère des Transports (Transport) is the desk residents of République française use for Permis de conduire, Carte grise, and Titre de transport régional. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is a live service of Ministère des Transports (Transport). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte grise",
+          "description": "Carte grise is a live service of Ministère des Transports (Transport). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Titre de transport régional",
+          "description": "Titre de transport régional is a live service of Ministère des Transports (Transport). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permis de conduire file was sent back because the name on the form does not match the civil register used by Ministère des Transports (Transport).",
+        "The receipt for Carte grise is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Titre de transport régional without travelling twice."
+      ],
+      "documentTips": [
+        "For Permis de conduire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carte grise, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de conduire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Transports (Transport). Ask whether Permis de conduire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permis de conduire with the name and date already held for Carte grise."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Titre de transport régional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sports",
+      "name": "Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth)",
+      "description": "Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth) is the desk residents of République française use for Pass Sport, Agrément d'association, and Licence fédérale. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Pass Sport",
+          "description": "Pass Sport is a live service of Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Agrément d'association",
+          "description": "Agrément d'association is a live service of Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licence fédérale",
+          "description": "Licence fédérale is a live service of Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pass Sport file was sent back because the name on the form does not match the civil register used by Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth).",
+        "The receipt for Agrément d'association is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Licence fédérale without travelling twice."
+      ],
+      "documentTips": [
+        "For Pass Sport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Agrément d'association, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pass Sport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Sports, de la Jeunesse et de la Vie associative (Sports and Youth). Ask whether Pass Sport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pass Sport with the name and date already held for Agrément d'association."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Licence fédérale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pme",
+      "name": "Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism)",
+      "description": "Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism) is the desk residents of République française use for Immatriculation d'artisan, Classement d'hébergement touristique, and Médiation de la consommation. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Immatriculation d'artisan",
+          "description": "Immatriculation d'artisan is a live service of Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Classement d'hébergement touristique",
+          "description": "Classement d'hébergement touristique is a live service of Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism). The counter in République française records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Médiation de la consommation",
+          "description": "Médiation de la consommation is a live service of Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism). The counter in République française records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Immatriculation d'artisan file was sent back because the name on the form does not match the civil register used by Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism).",
+        "The receipt for Classement d'hébergement touristique is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Médiation de la consommation without travelling twice."
+      ],
+      "documentTips": [
+        "For Immatriculation d'artisan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Classement d'hébergement touristique, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Immatriculation d'artisan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des PME, du Commerce, de l'Artisanat, du Tourisme et du Pouvoir d'achat (Small Business and Tourism). Ask whether Immatriculation d'artisan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Immatriculation d'artisan with the name and date already held for Classement d'hébergement touristique."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Médiation de la consommation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
